@@ -34,8 +34,6 @@ A full-travel mechanical replacement keyboard for the Timex/Sinclair 2068, using
 | `review/` | Preview images |
 | `tools/` | Python scripts that made the new design and its output files |
 
-SW31 is set slightly lower than its neighbours on purpose, so its keycap clears the edge of the case recess.
-
 ## Rebuilding the files
 
 The scripts need `shapely`; `render_gerbers.py` also needs `pygerber` and `pillow` (Python 3.13 works).
