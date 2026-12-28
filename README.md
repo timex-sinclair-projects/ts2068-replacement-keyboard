@@ -52,3 +52,9 @@ python3 tools/gerbers.py "new design/PCB_2068-keyboard-KS33-plate.json" gerbers/
 ## Datasheet
 
 [Gateron KS-33 Low Profile 2.0 (PDF)](https://github.com/wang-edward/ledaw/blob/main/hardware/board/pdfs/GATERONKS-33LowProfileRed20SwitchWhiteBottomHousingKS-33H10B050NN-Y31.pdf)
+
+## License
+
+Copyright © 2026 David Anderson. Licensed under the [CERN Open Hardware Licence Version 2 – Strongly Reciprocal](LICENSE) (CERN-OHL-S-2.0). You can make, change and sell this design; if you distribute it or boards made from it, you must share the source, including your changes, under the same license.
+
+Source location: https://github.com/timex-sinclair-projects/ts2068-replacement-keyboard
