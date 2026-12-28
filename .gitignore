@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Gateron's datasheets are not ours to redistribute; the README links to them
+*.pdf
