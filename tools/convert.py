@@ -237,6 +237,7 @@ from shapely.ops import polygonize
 import time, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from router import Router
+from silktext import NOTICE, NOTICE_NARROW, bottom_text
 edge = []
 for s in new_shapes:
     f = s.split('~')
@@ -285,6 +286,8 @@ new_errs = drc(new_shapes, 'new pcb')
 print(f'new circuit board: {len(new_errs)} clearance issues')
 for e in new_errs: print('   ', e)
 
+# repository address and licence, below the fourth row's solder joints
+new_shapes += bottom_text(NOTICE, SBX, SBY - u(14.2), 1.5, 2.6, gid, f4)
 pcb['shape'] = new_shapes
 os.makedirs(NEW, exist_ok=True)
 json.dump(pcb, open(os.path.join(NEW, 'PCB_2068-keyboard-KS33.json'), 'w'), separators=(',', ':'))
@@ -348,8 +351,15 @@ for x, y in old_cut:
     if dmin > 0.5:
         print(f'old plate cutout at ({x:.2f},{y:.2f}) is {dmin*U:.2f} mm from nearest switch')
 
+# repository address and licence, between the space bar switch and the right stabiliser cutout
+pshapes += bottom_text(NOTICE_NARROW, SBX + u(26.0), SBY - u(5.5), 1.4, 2.6, gid, f4)
 plate['shape'] = pshapes
 json.dump(plate, open(os.path.join(NEW, 'PCB_2068-keyboard-KS33-plate.json'), 'w'), separators=(',', ':'))
+
+# ---------------------------------------------------------------- faceplate: only the notice is new
+face = load('PCB_2068-keyboard-panel-copy-copy-copy_2026-10-27.json')
+face['shape'] += bottom_text(NOTICE_NARROW, 4200, 3420, 2.0, 3.4, gid, f4)
+json.dump(face, open(os.path.join(NEW, 'PCB_2068-keyboard-KS33-faceplate.json'), 'w'), separators=(',', ':'))
 
 # ---------------------------------------------------------------- schematic
 sch = load('SCH_2068-keyboard-6.25-1.25u-shift-1.5-enter_2026-10-27.json')

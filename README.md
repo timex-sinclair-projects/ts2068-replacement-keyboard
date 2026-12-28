@@ -27,7 +27,7 @@ A full-travel mechanical replacement keyboard for the Timex/Sinclair 2068, using
 
 | Folder | Contents |
 |---|---|
-| `new design/` | KS-33 circuit board, plate and schematic (EasyEDA Standard JSON), with [design notes](new%20design/NOTES.md) |
+| `new design/` | KS-33 circuit board, plate, faceplate and schematic (EasyEDA Standard JSON), with [design notes](new%20design/NOTES.md) |
 | `old design/` | Original Cherry MX boards, schematic and faceplate |
 | `gerbers/` | Files ready to order |
 | `lasercut/` | Faceplate as SVG and DXF |
@@ -45,6 +45,7 @@ python3 tools/convert.py "old design" "new design"
 python3 tools/verify.py "new design" review
 python3 tools/gerbers.py "new design/PCB_2068-keyboard-KS33.json" gerbers/circuit-board --pour
 python3 tools/gerbers.py "new design/PCB_2068-keyboard-KS33-plate.json" gerbers/plate
+python3 tools/gerbers.py "new design/PCB_2068-keyboard-KS33-faceplate.json" gerbers/faceplate
 ```
 
 `convert.py` overwrites the JSON files in `new design/`. The zips in `gerbers/` have to be rebuilt by hand from the matching folders.
@@ -55,6 +56,6 @@ python3 tools/gerbers.py "new design/PCB_2068-keyboard-KS33-plate.json" gerbers/
 
 ## License
 
-Copyright © 2026 David Anderson. Licensed under the [CERN Open Hardware Licence Version 2 – Strongly Reciprocal](LICENSE) (CERN-OHL-S-2.0). You can make, change and sell this design; if you distribute it or boards made from it, you must share the source, including your changes, under the same license.
+Copyright © 2023–2026 David Anderson. Licensed under the [CERN Open Hardware Licence Version 2 – Strongly Reciprocal](LICENSE) (CERN-OHL-S-2.0). You can make, change and sell this design; if you distribute it or boards made from it, you must share the source, including your changes, under the same license.
 
-Source location: https://github.com/timex-sinclair-projects/ts2068-replacement-keyboard
+Source location: https://github.com/timex-sinclair-projects/ts2068-replacement-keyboard. The address and license name are printed on the underside of each FR-4 board.

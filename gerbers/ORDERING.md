@@ -29,4 +29,4 @@ Notes:
 - **Corners:** JLC mills inside corners with a round cutter, so the square cutouts get small rounded corners. That's normal for plates.
 - **Not needed:** no assembly, BOM or pick-and-place files; the switches and connector are hand-soldered.
 
-Check the gerber viewer after uploading; it should match the previews in `../review/*-composite.png`.
+Check the gerber viewer after uploading; it should match the previews in `../review/`: `*-composite.png` from the front and `*-bottom.png` from behind.

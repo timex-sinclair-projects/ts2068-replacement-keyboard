@@ -60,4 +60,12 @@ for name, col in (('Drill_PTH_Through.DRL', (0, 0, 0)), ('Drill_NPTH_Through.DRL
         if x2 is not None:
             dr.line([((x - x0) * DPMM, (y1 - y) * DPMM), ((x2 - x0) * DPMM, (y1 - y2) * DPMM)], fill=col, width=int(dia * DPMM))
 canvas.save(os.path.join(out, os.path.basename(d) + '-composite.png'))
-print('composite written')
+
+# bottom silkscreen as seen from below
+canvas = Image.new('RGB', (W, H), (30, 60, 30))
+paste('GBL', (60, 110, 220), 0.7)
+paste('GBS', (200, 160, 60), 1.0)
+paste('GBO', (255, 255, 255), 1.0)
+paste('GKO', (255, 220, 0), 1.0)
+canvas.transpose(Image.FLIP_LEFT_RIGHT).save(os.path.join(out, os.path.basename(d) + '-bottom.png'))
+print('composites written')

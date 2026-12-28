@@ -8,9 +8,10 @@ Made from the Cherry MX design in `../old design` by `../tools/convert.py`.
 |---|---|
 | `PCB_2068-keyboard-KS33.json` | Circuit board (EasyEDA Standard) |
 | `PCB_2068-keyboard-KS33-plate.json` | Switch plate (the old "switch carrier") |
+| `PCB_2068-keyboard-KS33-faceplate.json` | FR-4 faceplate |
 | `SCH_2068-keyboard-KS33.json` | Schematic |
 
-The faceplate (`PCB_2068-keyboard-panel-…` in the old folder) is unchanged. Its outline and opening are also exported as Ponoko laser-cut files (1.0 mm aluminum) in `../lasercut/`; see `../lasercut/PONOKO.md`.
+The faceplate is the old one (`PCB_2068-keyboard-panel-…`) with only the silkscreen notice below added. Its outline and opening are also exported as Ponoko laser-cut files (1.0 mm aluminum) in `../lasercut/`; see `../lasercut/PONOKO.md`.
 
 ## What changed
 
@@ -21,6 +22,7 @@ The faceplate (`PCB_2068-keyboard-panel-…` in the old folder) is unchanged. It
   - Circuit board: two 6.6 mm wide openings, because the housings hang below the plate further than the 1.3 mm gap allows. They run out through the bottom edge as notches; a closed opening left only a 1.45 mm strip, and JLCPCB asks for at least 2 mm.
 - **Enter key**: the Cherry PCB-mount stabilizer holes are gone. The schematic says Enter is 1.5U, which doesn't need a stabilizer.
 - **Plate**: holds only the outline, mounting holes, 14.0 mm square switch cutouts and the stabilizer cutouts. The copied copper, switch footprints and headers from the old carrier board are removed. The cutout positions now come from the circuit board; the old carrier's Enter cutout was 0.47 mm off.
+- **Silkscreen**: the repository address and license are on the underside of all three boards. The lettering comes from `../tools/silktext.py`. If you distribute a modified version, change the address to where your source is.
 - **Schematic**: switches use footprint `GATERON-KS33-LP2`, and a 14th connector pin (GND) has been added, matching the GND pad that was already on the PCB.
 
 ## Before ordering
