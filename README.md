@@ -15,7 +15,7 @@ A full-travel mechanical replacement keyboard for the Timex/Sinclair 2068, using
 | Faceplate | 1.0 mm: FR-4 (`gerbers/ts2068-kbd-faceplate.zip`) or laser-cut aluminum (`lasercut/`) |
 | 42 switches | Gateron KS-33 Low Profile 2.0, soldered directly |
 | Space bar stabilizer | Gateron low-profile, plate-mounted, 6.25U |
-| Keycaps | MX-style stem, 6.25U space bar. Try one on a switch before buying a set. Legends and designs: [TS2068-keycaps](https://github.com/timex-sinclair-projects/TS2068-keycaps) |
+| Keycaps | MX-style stem: 39 × 1U (including left Shift), 2 × 1.25U (Enter and right Shift), 1 × 6.25U (space bar). Try one on a switch before buying a set. Legends and designs: [TS2068-keycaps](https://github.com/timex-sinclair-projects/TS2068-keycaps) |
 | Connector | 14 positions, for the flat cable to the motherboard |
 
 ## Ordering
